@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos - OmniCapture</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles-base.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <div class="logo-placeholder">OC</div>
+                    <div class="logo-text">Omni<span>Capture</span></div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="index.html#galeria">Galería</a></li>
+                    <li><a href="index.html#equipo">Equipo</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                    <li><a href="assets/browser.html">Explorador 3D</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero de Recursos -->
+    <section class="hero-subpage">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Recursos Técnicos</h1>
+                <p>Documentación, herramientas y materiales para profesionales de la fotogrametría</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navegación de Recursos -->
+    <section class="recursos-navegacion">
+        <div class="container">
+            <div class="recursos-tabs">
+                <a href="#documentacion" class="recurso-tab active">
+                    <i class="fas fa-book"></i>
+                    <span>Documentación</span>
+                </a>
+                <a href="#casos" class="recurso-tab">
+                    <i class="fas fa-trophy"></i>
+                    <span>Casos de Éxito</span>
+                </a>
+                <a href="#tutoriales" class="recurso-tab">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Tutoriales</span>
+                </a>
+                <a href="#api" class="recurso-tab">
+                    <i class="fas fa-code"></i>
+                    <span>API</span>
+                </a>
+                <a href="#descargas" class="recurso-tab">
+                    <i class="fas fa-download"></i>
+                    <span>Descargas</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentación -->
+    <section id="documentacion" class="recurso-seccion active">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-book"></i> Documentación Técnica</h2>
+                <p>Manuales, especificaciones y guías técnicas para nuestros servicios</p>
+            </div>
+            
+            <div class="documentacion-grid">
+                <!-- Manual de Fotogrametría -->
+                <div class="documento-card">
+                    <div class="documento-header">
+                        <div class="documento-icon">
+                            <i class="fas fa-camera-retro"></i>
+                        </div>
+                        <div class="documento-meta">
+                            <span class="documento-categoria">Manual Técnico</span>
+                            <span class="documento-version">v2.5</span>
+                        </div>
+                    </div>
+                    <h3>Manual de Fotogrametría Aplicada</h3>
+                    <p>Guía completa sobre principios, metodologías y mejores prácticas en fotogrametría profesional.</p>
+                    
+                    <div class="documento-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>PDF, 145 páginas</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Actualizado: Oct 2024</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-weight"></i>
+                            <span>15.2 MB</span>
+                        </div>
+                    </div>
+                    
+                    <div class="documento-tags">
+                        <span class="tag">Teoría</span>
+                        <span class="tag">Metodología</span>
+                        <span class="tag">Prácticas</span>
+                    </div>
+                    
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar PDF
+                    </a>
+                </div>
+
+                <!-- Especificaciones Técnicas -->
+                <div class="documento-card">
+                    <div class="documento-header">
+                        <div class="documento-icon">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <div class="documento-meta">
+                            <span class="documento-categoria">Especificaciones</span>
+                            <span class="documento-version">v1.2</span>
+                        </div>
+                    </div>
+                    <h3>Especificaciones Técnicas de Proyectos</h3>
+                    <p>Requisitos técnicos, formatos de entrega y estándares de calidad para todos nuestros servicios.</p>
+                    
+                    <div class="documento-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-file-word"></i>
+                            <span>DOCX, 89 páginas</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Actualizado: Sep 2024</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-weight"></i>
+                            <span>8.7 MB</span>
+                        </div>
+                    </div>
+                    
+                    <div class="documento-tags">
+                        <span class="tag">Formatos</span>
+                        <span class="tag">Estándares</span>
+                        <span class="tag">Calidad</span>
+                    </div>
+                    
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar DOCX
+                    </a>
+                </div>
+
+                <!-- Guía de Equipos -->
+                <div class="documento-card">
+                    <div class="documento-header">
+                        <div class="documento-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="documento-meta">
+                            <span class="documento-categoria">Guía Práctica</span>
+                            <span class="documento-version">v3.1</span>
+                        </div>
+                    </div>
+                    <h3>Guía de Equipos y Configuraciones</h3>
+                    <p>Configuración óptima de drones, cámaras y software para diferentes tipos de proyectos.</p>
+                    
+                    <div class="documento-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>PDF, 112 páginas</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Actualizado: Nov 2024</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-weight"></i>
+                            <span>22.4 MB</span>
+                        </div>
+                    </div>
+                    
+                    <div class="documento-tags">
+                        <span class="tag">Drones</span>
+                        <span class="tag">Software</span>
+                        <span class="tag">Configuración</span>
+                    </div>
+                    
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar PDF
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bibliografía -->
+            <div class="bibliografia">
+                <h3><i class="fas fa-book-open"></i> Bibliografía Recomendada</h3>
+                <div class="bibliografia-lista">
+                    <div class="libro">
+                        <div class="libro-info">
+                            <h4>Digital Photogrammetry</h4>
+                            <p class="libro-autor">Thomas Luhmann et al.</p>
+                            <p class="libro-editorial">Springer, 5th Edition</p>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-tiny">
+                            <i class="fas fa-external-link-alt"></i> Ver
+                        </a>
+                    </div>
+                    <div class="libro">
+                        <div class="libro-info">
+                            <h4>Close Range Photogrammetry</h4>
+                            <p class="libro-autor">Stuart Robson et al.</p>
+                            <p class="libro-editorial">Whittles Publishing</p>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-tiny">
+                            <i class="fas fa-external-link-alt"></i> Ver
+                        </a>
+                    </div>
+                    <div class="libro">
+                        <div class="libro-info">
+                            <h4>3D Recording and Modelling</h4>
+                            <p class="libro-autor">Fabio Remondino</p>
+                            <p class="libro-editorial">ISPRS Publications</p>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-tiny">
+                            <i class="fas fa-external-link-alt"></i> Ver
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casos de Éxito -->
+    <section id="casos" class="recurso-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-trophy"></i> Casos de Éxito</h2>
+                <p>Proyectos destacados y soluciones implementadas para nuestros clientes</p>
+            </div>
+
+            <div class="casos-grid">
+                <!-- Caso 1 -->
+                <div class="caso-detalle">
+                    <div class="caso-imagen">
+                        <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mina a cielo abierto">
+                        <div class="caso-badge">Minería</div>
+                    </div>
+                    <div class="caso-contenido">
+                        <h3>Mina a Cielo Abierto - Cálculo de Reservas</h3>
+                        <div class="caso-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 6 meses</span>
+                            <span><i class="fas fa-ruler-combined"></i> 500 hectáreas</span>
+                            <span><i class="fas fa-chart-line"></i> 98% precisión</span>
+                        </div>
+                        <p>Levantamiento fotogramétrico completo de mina de cobre para cálculo preciso de reservas minerales y planificación de extracción.</p>
+                        
+                        <div class="caso-resultados">
+                            <h4><i class="fas fa-check-circle"></i> Resultados obtenidos:</h4>
+                            <ul>
+                                <li>Reducción del 40% en costes de exploración</li>
+                                <li>Optimización del plan de extracción</li>
+                                <li>Modelo 3D actualizable mensualmente</li>
+                            </ul>
+                        </div>
+
+                        <div class="caso-tecnologias">
+                            <h4><i class="fas fa-microchip"></i> Tecnologías utilizadas:</h4>
+                            <div class="tech-badges">
+                                <span class="tech-badge">LiDAR UAV</span>
+                                <span class="tech-badge">RTK PPK</span>
+                                <span class="tech-badge">MeshRoom</span>
+                                <span class="tech-badge">CloudCompare</span>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn">
+                            <i class="fas fa-file-pdf"></i> Ver caso completo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Caso 2 -->
+                <div class="caso-detalle">
+                    <div class="caso-imagen">
+                        <img src="https://images.unsplash.com/photo-1512917735192-5a0e84c29a60?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Puente histórico">
+                        <div class="caso-badge">Patrimonio</div>
+                    </div>
+                    <div class="caso-contenido">
+                        <h3>Puente Histórico - Digitalización para Restauración</h3>
+                        <div class="caso-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2 semanas</span>
+                            <span><i class="fas fa-ruler-combined"></i> 150 metros</span>
+                            <span><i class="fas fa-chart-line"></i> 2mm precisión</span>
+                        </div>
+                        <p>Digitalización completa de puente histórico del siglo XIX para proyecto de restauración y conservación del patrimonio cultural.</p>
+                        
+                        <div class="caso-resultados">
+                            <h4><i class="fas fa-check-circle"></i> Resultados obtenidos:</h4>
+                            <ul>
+                                <li>Modelo BIM para restauración</li>
+                                <li>Detectados daños estructurales ocultos</li>
+                                <li>Base para monitorización continua</li>
+                            </ul>
+                        </div>
+
+                        <div class="caso-tecnologias">
+                            <h4><i class="fas fa-microchip"></i> Tecnologías utilizadas:</h4>
+                            <div class="tech-badges">
+                                <span class="tech-badge">Escáner terrestre</span>
+                                <span class="tech-badge">Fotogrametría de cerca</span>
+                                <span class="tech-badge">Blender</span>
+                                <span class="tech-badge">AutoCAD</span>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn">
+                            <i class="fas fa-file-pdf"></i> Ver caso completo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutoriales -->
+    <section id="tutoriales" class="recurso-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-graduation-cap"></i> Tutoriales y Webinars</h2>
+                <p>Aprende técnicas de fotogrametría con nuestros tutoriales paso a paso</p>
+            </div>
+
+            <div class="tutoriales-grid">
+                <div class="tutorial-categoria">
+                    <h3><i class="fas fa-video"></i> Video Tutoriales</h3>
+                    <div class="videos-lista">
+                        <div class="video-item">
+                            <div class="video-miniatura">
+                                <img src="https://images.unsplash.com/photo-1561070791-37d63a642353?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Tutorial de captura">
+                                <div class="video-duracion">15:32</div>
+                            </div>
+                            <div class="video-info">
+                                <h4>Técnicas de Captura para Exteriores</h4>
+                                <p>Aprende a planificar y ejecutar misiones de fotogrametría en exteriores con drones.</p>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-eye"></i> 1.2k vistas</span>
+                                    <span><i class="fas fa-calendar-alt"></i> Hace 2 semanas</span>
+                                </div>
+                                <a href="#" class="btn btn-small">
+                                    <i class="fas fa-play"></i> Ver tutorial
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="video-item">
+                            <div class="video-miniatura">
+                                <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Procesamiento">
+                                <div class="video-duracion">22:15</div>
+                            </div>
+                            <div class="video-info">
+                                <h4>Procesamiento en MeshRoom</h4>
+                                <p>Guía completa de procesamiento de imágenes en MeshRoom para obtener modelos optimizados.</p>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-eye"></i> 2.4k vistas</span>
+                                    <span><i class="fas fa-calendar-alt"></i> Hace 1 mes</span>
+                                </div>
+                                <a href="#" class="btn btn-small">
+                                    <i class="fas fa-play"></i> Ver tutorial
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-categoria">
+                    <h3><i class="fas fa-chalkboard-teacher"></i> Próximos Webinars</h3>
+                    <div class="webinars-lista">
+                        <div class="webinar-item">
+                            <div class="webinar-fecha">
+                                <div class="dia">15</div>
+                                <div class="mes">NOV</div>
+                            </div>
+                            <div class="webinar-info">
+                                <h4>Fotogrametría para Patrimonio Cultural</h4>
+                                <p class="webinar-horario"><i class="fas fa-clock"></i> 16:00 - 18:00 CET</p>
+                                <p class="webinar-ponente"><i class="fas fa-user"></i> Dra. Claudia Rojas</p>
+                                <a href="#" class="btn btn-outline btn-small">
+                                    <i class="fas fa-calendar-plus"></i> Inscribirse
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="webinar-item">
+                            <div class="webinar-fecha">
+                                <div class="dia">28</div>
+                                <div class="mes">NOV</div>
+                            </div>
+                            <div class="webinar-info">
+                                <h4>LiDAR vs Fotogrametría: Casos de Uso</h4>
+                                <p class="webinar-horario"><i class="fas fa-clock"></i> 11:00 - 13:00 CET</p>
+                                <p class="webinar-ponente"><i class="fas fa-user"></i> Dr. Alejandro Márquez</p>
+                                <a href="#" class="btn btn-outline btn-small">
+                                    <i class="fas fa-calendar-plus"></i> Inscribirse
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API -->
+    <section id="api" class="recurso-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-code"></i> API de Desarrollo</h2>
+                <p>Integra nuestros servicios de fotogrametría en tus aplicaciones</p>
+            </div>
+
+            <div class="api-info">
+                <div class="api-descripcion">
+                    <p>Nuestra API RESTful te permite integrar funcionalidades de procesamiento fotogramétrico directamente en tus aplicaciones. Procesa imágenes, genera modelos 3D y accede a resultados programáticamente.</p>
+                    
+                    <div class="api-caracteristicas">
+                        <h4><i class="fas fa-check-circle"></i> Características principales:</h4>
+                        <ul>
+                            <li>Procesamiento asíncrono de imágenes</li>
+                            <li>Generación de modelos en múltiples formatos</li>
+                            <li>Webhooks para notificaciones</li>
+                            <li>Documentación Swagger/OpenAPI</li>
+                            <li>Soporte para SDK en Python y JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="api-sidebar">
+                    <div class="api-stats">
+                        <div class="stat-item">
+                            <div class="stat-num">99.5%</div>
+                            <div class="stat-label">Uptime</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">≤ 200ms</div>
+                            <div class="stat-label">Latencia</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">REST</div>
+                            <div class="stat-label">Arquitectura</div>
+                        </div>
+                    </div>
+
+                    <div class="api-docs">
+                        <h4><i class="fas fa-book"></i> Documentación:</h4>
+                        <div class="docs-links">
+                            <a href="#" class="doc-link">
+                                <i class="fab fa-swagger"></i> API Reference
+                            </a>
+                            <a href="#" class="doc-link">
+                                <i class="fab fa-python"></i> Python SDK
+                            </a>
+                            <a href="#" class="doc-link">
+                                <i class="fab fa-js"></i> JavaScript SDK
+                            </a>
+                            <a href="#" class="doc-link">
+                                <i class="fas fa-code"></i> Ejemplos de código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ejemplo de código -->
+            <div class="api-ejemplo">
+                <h4><i class="fas fa-laptop-code"></i> Ejemplo rápido (Python):</h4>
+                <pre><code class="python">import omnicapture
+
+# Configurar cliente
+client = omnicapture.Client(api_key="tu_api_key")
+
+# Subir imágenes para procesamiento
+job = client.create_job(
+    name="Mi Proyecto 3D",
+    images=["imagen1.jpg", "imagen2.jpg", ...],
+    output_format="obj"
+)
+
+# Esperar resultados
+model = client.wait_for_job(job.id)
+
+# Descargar modelo
+model.download("modelo.obj")</code></pre>
+            </div>
+
+            <div class="api-cta">
+                <h3>¿Listo para empezar?</h3>
+                <p>Regístrate para obtener tu API key y empezar a integrar fotogrametría en tus aplicaciones.</p>
+                <div class="api-botones">
+                    <a href="#" class="btn">
+                        <i class="fas fa-key"></i> Obtener API Key
+                    </a>
+                    <a href="#" class="btn btn-outline">
+                        <i class="fas fa-question-circle"></i> Soporte Técnico
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Descargas -->
+    <section id="descargas" class="recurso-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-download"></i> Descargas</h2>
+                <p>Software, plantillas y recursos adicionales</p>
+            </div>
+
+            <div class="descargas-categorias">
+                <div class="categoria-descargas">
+                    <h3><i class="fas fa-desktop"></i> Software</h3>
+                    <div class="descargas-lista">
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>MeshLab omni Re2 eddition</h4>
+                                <p>Version mejorada de mashlab con adaptaciones y nuevas herramientas</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 5.9 GB</span>
+                                    <span><i class="fas fa-windows"></i> Linux</span>
+                                    <span><i class="fas fa-file-archive"></i> 7z</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>MeshCam 1.3</h4>
+                                <p>App de camara especializada en captura de fotos para meshroom que aptrobecha Camera2API</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 290 MB</span>
+                                    <span><i class="fas fa-windows"></i> Android</span>
+                                    <span><i class="fas fa-file-archive"></i> APK</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>Unreal 5.1+ Pluggin</h4>
+                                <p>Plugin de unreal para manejar la libreria de assets desde dentro del editor</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 67 MB</span>
+                                    <span><i class="fas fa-windows"></i> Windows, Linux</span>
+                                    <span><i class="fas fa-file-archive"></i> 7z</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>Unity 6.0+ Pluggin</h4>
+                                <p>Plugin de unity para manejar la libreria de assets desde dentro del editor</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 106 MB</span>
+                                    <span><i class="fas fa-windows"></i> Windows, Linux</span>
+                                    <span><i class="fas fa-file-archive"></i> 7z</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>Unigine 2.19+ Pluggin</h4>
+                                <p>Plugin de unigine para manejar la libreria de assets desde dentro del editor</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 52 MB</span>
+                                    <span><i class="fas fa-windows"></i> Windows</span>
+                                    <span><i class="fas fa-file-archive"></i> 7z</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>O3DE Pluggin</h4>
+                                <p>Plugin de O3DE para manejar la libreria de assets desde dentro del editor</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 29 MB</span>
+                                    <span><i class="fas fa-windows"></i> Windows, Linux</span>
+                                    <span><i class="fas fa-file-archive"></i> 7z</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>Blender 4.1+ Pluggin</h4>
+                                <p>Plugin de blender para manejar la libreria de assets desde dentro del editor</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 82 MB</span>
+                                    <span><i class="fas fa-windows"></i> Windows, Linux</span>
+                                    <span><i class="fas fa-file-archive"></i> 7z</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>Maya Pluggin</h4>
+                                <p>Plugin de maya para manejar la libreria de assets desde dentro del editor</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 67 MB</span>
+                                    <span><i class="fas fa-windows"></i> Windows, Linux</span>
+                                    <span><i class="fas fa-file-archive"></i> 7z</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="categoria-descargas">
+                    <h3><i class="fas fa-file-alt"></i> Plantillas</h3>
+                    <div class="descargas-lista">
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>Plantilla de Proyecto</h4>
+                                <p>Estructura estándar de carpetas y documentación para nuevos proyectos.</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 15 MB</span>
+                                    <span><i class="fas fa-file-archive"></i> ZIP</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>AliceVision outdoor configs</h4>
+                                <p>Estructura estándar de carpetas y documentación para nuevos proyectos.</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 419 KB</span>
+                                    <span><i class="fas fa-file-archive"></i> Json</span>
+                                </div>
+                            </div>
+                            
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>AliceVision indoor configs</h4>
+                                <p>Estructura estándar de carpetas y documentación para nuevos proyectos.</p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 419 KB</span>
+                                    <span><i class="fas fa-file-archive"></i> Json</span>
+                                </div>
+                            </div>
+                            
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                        <div class="descarga-item">
+                            <div class="descarga-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="descarga-info">
+                                <h4>ImageMagic scripts</h4>
+                                <p>scripts de ImageMagic para procesar las imagenes </p>
+                                <div class="descarga-meta">
+                                    <span><i class="fas fa-weight"></i> 419 KB</span>
+                                    <span><i class="fas fa-file-archive"></i> 7z</span>
+                                </div>
+                            </div>
+                            
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-download"></i> Descargar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <div class="logo-placeholder">OC</div>
+                        <div class="logo-text">Omni<span>Capture</span></div>
+                    </div>
+                    <p style="margin: 25px 0; color: var(--text-secondary); line-height: 1.7; font-size: 1.05rem;">
+                        Compartiendo conocimiento y herramientas para la comunidad de fotogrametría.
+                    </p>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Topografía Avanzada</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Inspección Industrial</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Urbanismo Digital</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Fotogrametría Aérea</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Escaneo LiDAR</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Recursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="assets/browser.html"><i class="fas fa-chevron-right"></i> Explorador 3D</a></li>
+                        <li><a href="recursos.html#documentacion"><i class="fas fa-chevron-right"></i> Documentación</a></li>
+                        <li><a href="recursos.html#casos"><i class="fas fa-chevron-right"></i> Casos de Éxito</a></li>
+                        <li><a href="recursos.html#tutoriales"><i class="fas fa-chevron-right"></i> Tutoriales</a></li>
+                        <li><a href="recursos.html#api"><i class="fas fa-chevron-right"></i> API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="legal/privacidad.html"><i class="fas fa-chevron-right"></i> Privacidad</a></li>
+                        <li><a href="legal/terminos.html"><i class="fas fa-chevron-right"></i> Términos</a></li>
+                        <li><a href="legal/cookies.html"><i class="fas fa-chevron-right"></i> Cookies</a></li>
+                        <li><a href="legal/aviso-legal.html"><i class="fas fa-chevron-right"></i> Aviso Legal</a></li>
+                        <li><a href="legal/calidad.html"><i class="fas fa-chevron-right"></i> Calidad</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 OmniCapture. Todos los derechos reservados. | 
+                    <a href="legal/privacidad.html">Política de Privacidad</a> | 
+                    <a href="legal/terminos.html">Términos de Servicio</a> | 
+                    <a href="assets/browser.html">Explorador 3D</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+    <script src="js/recursos.js"></script>
+</body>
+</html>

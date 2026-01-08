@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniCapture</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles-base.css">
+  </head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                    <div class="logo-text">Omni<span>Capture</span></div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="galery/galery.html">Galería</a></li>
+                    <li><a href="#equipo">Equipo</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="galery/galery.html" class="floating">Explorador 3D</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- primero -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transformamos Realidad en Datos 3D</h1>
+                <p>Soluciones avanzadas en fotogrametría para capturar, procesar y visualizar entornos con precisión milimétrica</p>
+                <div class="hero-buttons">
+                    <a href="assets/browser.html" class="btn">
+                        <i class="fas fa-cube"></i>Explorador de Recursos
+                    </a>
+                    <a href="#contacto" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i>Contacto
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- acerca de -->
+    <section id="nosotros">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre OmniCapture</h2>
+                <p>Líderes en soluciones de fotogrametría profesional para múltiples industrias</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Excelencia en Captura Digital</h3>
+                    <p>En OmniCapture, combinamos tecnología de vanguardia con expertise profesional para ofrecer servicios de fotogrametría que superan las expectativas. Fundada en 2015, hemos revolucionado la forma en que las empresas perciben y utilizan los datos espaciales.</p>
+                    <p>Nuestra metodología integral permite capturar entornos complejos con una <span class="highlight">precisión milimétrica</span>, transformando puntos de datos en modelos 3D utilizables para análisis, planificación y visualización.</p>
+                    <p>Trabajamos con estándares rigurosos de calidad y nos adaptamos a las necesidades específicas de cada proyecto, garantizando resultados que impulsan la toma de decisiones estratégicas en sectores como minería, construcción y patrimonio cultural.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1561070791-37d63a642353?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Equipo de fotogrametría en acción">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- servicios y cosas -->
+    <section id="servicios" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Soluciones especializadas para diversas aplicaciones industriales y comerciales</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Topografía Avanzada</h3>
+                    <p>Levantamientos topográficos de alta precisión para proyectos de ingeniería civil, minería y planificación territorial con tecnologías LiDAR y fotogrametría.</p>
+                    <a href="#" class="btn">Más información</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Inspección Industrial</h3>
+                    <p>Monitoreo y análisis de estructuras industriales mediante modelos 3D detallados para mantenimiento predictivo y gestión de activos críticos.</p>
+                    <a href="#" class="btn">Más información</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3>Urbanismo Digital</h3>
+                    <p>Modelos 3D de ciudades y desarrollos urbanos para planificación estratégica, gestión de infraestructuras y simulaciones de crecimiento urbano.</p>
+                    <a href="#" class="btn">Más información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- galeria -->
+    <section id="galeria" class="gallery-section">
+        <div class="container">
+            <div class="gallery-header">
+                <div class="section-header" style="margin-bottom: 0; text-align: left;">
+                    <h2>Galería de Assets</h2>
+                    <p>Modelos 3D y capturas de alta precisión para diversos sectores</p>
+                </div>
+                <a href="assets/browser.html" class="view-all">
+                    <i class="fas fa-arrow-right"></i>Ver todos los recursos
+                </a>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Modelo 3D de edificio" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Edificio Corporativo</h3>
+                        <p>Modelo 3D detallado para simulación de iluminación y análisis estructural</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Minería a cielo abierto" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Mina a Cielo Abierto</h3>
+                        <p>Captura fotogramétrica para cálculo de volúmenes y planificación de extracción</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1512917735192-5a0e84c29a60?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Puente histórico" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Puente Histórico</h3>
+                        <p>Digitalización patrimonial para restauración y preservación del patrimonio cultural</p>
+                    </div>
+                </div>
+            </div>
+            <a href="assets/browser.html" class="browser-link">
+                <i class="fas fa-cube"></i>Acceder al Explorador de Recursos 3D
+            </a>
+        </div>
+    </section>
+
+    <!-- grupo -->
+    <section id="equipo">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestro Equipo</h2>
+                <p>Profesionales apasionados por la innovación y la excelencia técnica</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-badge">Director</div>
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dr. Alejandro Márquez">
+                    </div>
+                    <div class="member-info">
+                        <h3>Dr. Alejandro Márquez</h3>
+                        <p class="role">Director Técnico</p>
+                        <p class="bio">Especialista en fotogrametría con 15 años de experiencia en captura de datos geoespaciales y procesamiento de nubes de puntos.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-badge">Experta</div>
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dra. Claudia Rojas">
+                    </div>
+                    <div class="member-info">
+                        <h3>Dra. Claudia Rojas</h3>
+                        <p class="role">Jefa de Procesamiento</p>
+                        <p class="bio">Experta en algoritmos de procesamiento de nubes de puntos y generación de modelos 3D optimizados para múltiples plataformas.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-researchgate"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-badge">Especialista</div>
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ing. Carlos Vega">
+                    </div>
+                    <div class="member-info">
+                        <h3>Ing. Carlos Vega</h3>
+                        <p class="role">Especialista en Drones</p>
+                        <p class="bio">Piloto profesional con certificación en operación de UAVs para misiones de captura aérea complejas y entornos extremos.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contacto -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contáctanos</h2>
+                <p>¿Listo para transformar tu proyecto con nuestra tecnología de fotogrametría?</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Dirección</h3>
+                            <p>Calle Innovación 345, Parque Tecnológico</p>
+                            <p>Madrid, España 28034</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Teléfono</h3>
+                            <p>+34 912 345 678</p>
+                            <p>+34 612 345 678 (Urgencias)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Correo Electrónico</h3>
+                            <p>info@omnicapture.es</p>
+                            <p>proyectos@omnicapture.es</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <input type="text" id="subject" placeholder="¿Sobre qué quieres hablar?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- lo de abajo -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                        <div class="logo-text">Omni<span>Capture</span></div>
+                    </div>
+                    <p style="margin: 25px 0; color: var(--text-secondary); line-height: 1.7; font-size: 1.05rem;">
+                        Pioneros en soluciones de fotogrametría profesional con un compromiso inquebrantable con la precisión y la innovación. Transformamos la realidad en datos accionables.
+                    </p>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Fotogrametría Aérea</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Escaneo Terrestre LiDAR</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Modelos 3D Industriales</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Análisis de Cambios</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Plataforma Web 3D</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Recursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="galery/galery.html"><i class="fas fa-chevron-right"></i> Explorador de Recursos</a></li>
+                        <li><a href="recursos.html"><i class="fas fa-chevron-right"></i> Documentación Técnica</a></li>
+                        <li><a href="recursos.html"><i class="fas fa-chevron-right"></i> Casos de Éxito</a></li>
+                        <li><a href="recursos.html"><i class="fas fa-chevron-right"></i> Webinars y Tutoriales</a></li>
+                        <li><a href="recursos.html"><i class="fas fa-chevron-right"></i> API de Desarrollo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="legal/privacidad.html"><i class="fas fa-chevron-right"></i> Política de Privacidad</a></li>
+                        <li><a href="legal/terminos.html"><i class="fas fa-chevron-right"></i> Términos de Servicio</a></li>
+                        <li><a href="legal/cookies.html"><i class="fas fa-chevron-right"></i> Cookies</a></li>
+                        <li><a href="legal/aviso-legal.html"><i class="fas fa-chevron-right"></i> Aviso Legal</a></li>
+                        <li><a href="legal/calidad.html"><i class="fas fa-chevron-right"></i> Política de Calidad</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 OmniCapture. Todos los derechos reservados. | 
+                    <a href="#">Política de Privacidad</a> | 
+                    <a href="#">Términos de Servicio</a> | 
+                    <a href="assets/browser.html">Explorador de Recursos 3D</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
